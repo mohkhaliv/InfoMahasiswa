@@ -1,0 +1,27 @@
+name: infomahasiswa_app
+description: A Flutter app for displaying student information and courses.
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.2.1
+  path_provider: ^2.1.5
+  image_picker: ^0.8.5+3 # Tambahkan untuk fitur kamera dan galeri
+  fl_chart: ^1.0.0
+  http: ^1.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/student_photo.jpg
